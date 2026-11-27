@@ -1,28 +1,204 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My IT Coursework</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My IT Coursework Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f3fa;
+            color: #252442;
+        }
+
+        header {
+            background: linear-gradient(135deg, #171744, #6546a5);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #24204d;
+            padding: 16px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d5b8ff;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #30205e;
+            font-size: 28px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            border-top: 5px solid #7952bd;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #39246b;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #60419b;
+            color: white;
+            text-decoration: none;
+            padding: 11px 18px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            background: #292052;
+        }
+
+        footer {
+            background: #201c43;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
+<header>
     <h1>Welcome to My IT Coursework</h1>
+    <p>Exploring Technology, Creativity and Innovation</p>
+    <p>Bachelor of Information Technology</p>
+</header>
 
-    <h2>My Projects</h2>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#projects">My Projects</a>
+    <a href="#contact">About</a>
+</nav>
 
-    <ul>
-      <li><a href="calculator.html">calculator</a></li>
-        <li><a href="cv.html">My CV</a></li>
-        <li><a href="layout.html">My Layout Project</a></li>
-        <li><a href="page2.html">Page 2</a></li>
-        <li><a href="page3.html">Page 3</a></li>
-      <li><a href="style.css">style</a></li>
-      <li><a href="table.html">table</a></li>
-      <li><a href="web2.html">web2</a></li>
-        <li><a href="https://shadiahnamyalo8-sys.github.io/student-registration-form/">Student Registration Form</a></li>
-    </ul>
-  <h2>Nature Flowers</h2>
-  <img scr="nature-flowers-garden.jpg alt="863963">
+<section class="container" id="home">
+    <h2 class="section-title">My Academic Portfolio</h2>
+    <p style="text-align:center; line-height:1.8;">
+        Welcome to my academic portfolio. This website showcases
+        my practical projects and skills developed during my
+        Information Technology studies.
+    </p>
+</section>
+
+<section class="container" id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>🧮 Calculator</h3>
+            <p>A practical project demonstrating my web design skills.</p>
+            <a href="calculator.html">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>👩‍💻 My CV</h3>
+            <p>A personal curriculum vitae created using HTML and CSS.</p>
+            <a href="cv.html">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Layout Project</h3>
+            <p>A demonstration of webpage layout and design.</p>
+            <a href="layout.html">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>📄 Page 2</h3>
+            <p>Explore another practical webpage project.</p>
+            <a href="page2.html">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>📄 Page 3</h3>
+            <p>Explore another part of my web development practice.</p>
+            <a href="page3.html">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <h3>My IT Academic Journey</h3>
+    <p>Bachelor of Information Technology</p>
+    <p>Learning Today, Innovating Tomorrow.</p>
+    <p>&copy; 2026 My IT Coursework Portfolio</p>
+</footer>
 
 </body>
 </html>
