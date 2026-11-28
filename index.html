@@ -4,129 +4,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My IT Coursework Portfolio</title>
+    <title>My IT Coursework</title>
 
     <style>
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
         body {
+            margin: 0;
             font-family: Arial, sans-serif;
-            background: #f4f3fa;
-            color: #252442;
+            background: #f1f5f9;
+            color: #263238;
         }
 
         header {
-            background: linear-gradient(135deg, #171744, #6546a5);
+            background: linear-gradient(135deg, #102a43, #1d4e89);
             color: white;
             text-align: center;
-            padding: 65px 20px;
+            padding: 55px 20px;
         }
 
         header h1 {
-            font-size: 36px;
-            margin-bottom: 15px;
+            font-size: 32px;
+            margin-bottom: 12px;
         }
 
         header p {
             font-size: 17px;
-            line-height: 1.6;
         }
 
-        nav {
-            background: #24204d;
-            padding: 16px;
-            text-align: center;
+        .gold-line {
+            width: 85px;
+            height: 4px;
+            background: #e5b342;
+            margin: 20px auto;
+            border-radius: 5px;
         }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #d5b8ff;
-        }
-
-        .container {
+        main {
+            width: 90%;
             max-width: 1100px;
-            margin: auto;
-            padding: 45px 20px;
+            margin: 40px auto;
+            text-align: center;
         }
 
-        .section-title {
-            text-align: center;
-            margin-bottom: 30px;
-            color: #30205e;
-            font-size: 28px;
+        main h2 {
+            color: #102a43;
+            margin-bottom: 12px;
+        }
+
+        .intro {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 35px;
         }
 
         .projects {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
             gap: 25px;
         }
 
         .card {
             background: white;
-            padding: 28px;
-            border-radius: 14px;
-            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
-            transition: 0.3s;
-            border-top: 5px solid #7952bd;
+            padding: 30px 20px;
+            border-radius: 12px;
+            border-top: 5px solid #e5b342;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+            transition: transform 0.3s;
         }
 
         .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transform: translateY(-7px);
+        }
+
+        .card .number {
+            font-size: 35px;
+            color: #d9a441;
+            font-weight: bold;
         }
 
         .card h3 {
-            color: #39246b;
-            margin-bottom: 12px;
+            color: #102a43;
         }
 
         .card p {
-            color: #666;
-            line-height: 1.6;
-            margin-bottom: 20px;
+            color: #64748b;
+            line-height: 1.5;
+            min-height: 65px;
         }
 
         .card a {
             display: inline-block;
-            background: #60419b;
+            background: #102a43;
             color: white;
             text-decoration: none;
-            padding: 11px 18px;
-            border-radius: 7px;
+            padding: 12px 18px;
+            border-radius: 6px;
             font-weight: bold;
+            margin-top: 10px;
         }
 
         .card a:hover {
-            background: #292052;
+            background: #e5b342;
+            color: #102a43;
         }
 
         footer {
-            background: #201c43;
+            background: #102a43;
             color: white;
             text-align: center;
-            padding: 25px;
-            line-height: 1.8;
+            padding: 22px;
+            margin-top: 50px;
         }
 
         @media (max-width: 600px) {
             header h1 {
-                font-size: 27px;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 7px;
+                font-size: 25px;
             }
         }
     </style>
@@ -134,71 +130,87 @@
 
 <body>
 
-<header>
-    <h1>Welcome to My IT Coursework</h1>
-    <p>Exploring Technology, Creativity and Innovation</p>
-    <p>Bachelor of Information Technology</p>
-</header>
+    <header>
+        <h1>WELCOME TO MY IT COURSEWORK WEBSITE</h1>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#projects">My Projects</a>
-    <a href="#contact">About</a>
-</nav>
+        <div class="gold-line"></div>
 
-<section class="container" id="home">
-    <h2 class="section-title">My Academic Portfolio</h2>
-    <p style="text-align:center; line-height:1.8;">
-        Welcome to my academic portfolio. This website showcases
-        my practical projects and skills developed during my
-        Information Technology studies.
-    </p>
-</section>
+        <p>My Academic Projects and Practical Work</p>
+        <p>Uganda Martyrs University</p>
+    </header>
 
-<section class="container" id="projects">
-    <h2 class="section-title">My Projects</h2>
+    <main>
 
-    <div class="projects">
+        <h2>EXPLORE MY COURSEWORK</h2>
 
-        <div class="card">
-            <h3>🧮 Calculator</h3>
-            <p>A practical project demonstrating my web design skills.</p>
-            <a href="calculator.html">View Project</a>
+        <p class="intro">
+            Welcome to my coursework website.
+            Here you can explore my academic projects,
+            web development exercises and practical assignments.
+        </p>
+
+        <div class="projects">
+
+            <div class="card">
+                <div class="number">01</div>
+                <h3>My CV</h3>
+                <p>
+                    View my curriculum vitae and personal
+                    professional information.
+                </p>
+                <a href="CV.html">View My CV</a>
+            </div>
+
+            <div class="card">
+                <div class="number">02</div>
+                <h3>Layout Design</h3>
+                <p>
+                    Explore my HTML and CSS webpage
+                    layout practical exercise.
+                </p>
+                <a href="layout.html">View Layout</a>
+            </div>
+
+            <div class="card">
+                <div class="number">03</div>
+                <h3>Page Two</h3>
+                <p>
+                    View another practical webpage
+                    created using HTML.
+                </p>
+                <a href="page2.html">Open Page Two</a>
+            </div>
+
+            <div class="card">
+                <div class="number">04</div>
+                <h3>Page Three</h3>
+                <p>
+                    Explore another one of my
+                    web development exercises.
+                </p>
+                <a href="page3.html">Open Page Three</a>
+            </div>
+
+            <div class="card">
+                <div class="number">05</div>
+                <h3>Student Registration</h3>
+                <p>
+                    Open my student registration form
+                    and explore the registration page.
+                </p>
+                <a href="https://shadiahnamyalo8-sys.github.io/student-registration-form/">
+                    Open Registration Form
+                </a>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>👩‍💻 My CV</h3>
-            <p>A personal curriculum vitae created using HTML and CSS.</p>
-            <a href="cv.html">View Project</a>
-        </div>
+    </main>
 
-        <div class="card">
-            <h3>🎨 Layout Project</h3>
-            <p>A demonstration of webpage layout and design.</p>
-            <a href="layout.html">View Project</a>
-        </div>
-
-        <div class="card">
-            <h3>📄 Page 2</h3>
-            <p>Explore another practical webpage project.</p>
-            <a href="page2.html">View Project</a>
-        </div>
-
-        <div class="card">
-            <h3>📄 Page 3</h3>
-            <p>Explore another part of my web development practice.</p>
-            <a href="page3.html">View Project</a>
-        </div>
-
-    </div>
-</section>
-
-<footer id="contact">
-    <h3>My IT Academic Journey</h3>
-    <p>Bachelor of Information Technology</p>
-    <p>Learning Today, Innovating Tomorrow.</p>
-    <p>&copy; 2026 My IT Coursework Portfolio</p>
-</footer>
+    <footer>
+        <p>My IT Coursework Website</p>
+        <p>Uganda Martyrs University</p>
+    </footer>
 
 </body>
 </html>
